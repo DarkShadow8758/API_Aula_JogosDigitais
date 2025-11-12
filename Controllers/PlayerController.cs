@@ -7,10 +7,11 @@ namespace API_Aula.Controllers
     {
         public static List<Player> players = new()
        {
+           new Player { Id = "1", Vida = "1", QuantidadeItens = "0", PosicaoX = "1", PosicaoY = "33", PosicaoZ = "0"},
            new Player { Id = "123", Vida = "10", QuantidadeItens = "0", PosicaoX = "1", PosicaoY = "33", PosicaoZ = "0"},
            new Player { Id = "13", Vida = "10", QuantidadeItens = "3", PosicaoX = "1", PosicaoY = "33", PosicaoZ = "0"}
        };
-        //get all
+        //get all       d
         [HttpGet]
         [Route("api/players")]
         public IActionResult GetPlayers()
